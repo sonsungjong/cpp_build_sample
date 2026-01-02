@@ -1,0 +1,32 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Build Cpp SungJong",
+        "type": "shell",
+        "command": "g++",
+        "args": [
+          "-std=c++17",
+          "-g",
+          "*.cpp",
+          "-o",
+          "filename.out",
+          "-Wl,-Bstatic",
+          "-l:libboost_system.a",
+          "-l:libboost_locale.a",
+          "-l:libboost_container.a",
+          "-l:libboost_context.a",
+          "-l:libboost_thread.a",
+          "-Wl,-Bdynamic",
+          "-lpthread"
+        ],
+        "group": {
+          "kind": "build",
+          "isDefault": true
+        },
+        "problemMatcher": [],
+        "detail": "Ctrl + Shift + B"
+      }
+    ]
+  }
+  
